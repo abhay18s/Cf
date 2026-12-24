@@ -1,0 +1,19 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Java build output
+*.class
+out/
+build/
+target/
+
+# Local contest input and output
+/input.txt
+/output.txt
+
+# Windows and macOS
+Thumbs.db
+.DS_Store
